@@ -1,2 +1,4 @@
 # s250050-del.github.io
-a purely static website
+good
+good
+good
